@@ -1,0 +1,6 @@
+{
+  "name": "仙山楼阁 · 青绿山水三维重塑",
+  "description": "以古代青绿山水界画名作为蓝本的Three.js三维悬浮仙山楼阁交互展陈，还原重檐殿宇、青绿峰峦、古松飞瀑与卷云天穹，支持自由环绕视角与四季风光自动流转。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
